@@ -1,8 +1,8 @@
 import {customElement} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {html} from 'lit';
-import '../internal/bci-button';
+import '../internal/bci-button.js';
 import {successAnimation} from '../images/success.js';
 import store from '../../state/store';
 import {closeModal} from '../../api';

@@ -1,8 +1,8 @@
 import {TemplateResult, html} from 'lit';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
-import {ConnectorType} from '../../types/ConnectorType';
-import {ConnectorConfig} from '../../types/ConnectorConfig';
+import {ConnectorType} from '../../types/ConnectorType.js';
+import {ConnectorConfig} from '../../types/ConnectorConfig.js';
 import store from '../../state/store';
 import {classes} from '../css/classes';
 

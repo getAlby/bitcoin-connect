@@ -1,14 +1,14 @@
 import {customElement, state} from 'lit/decorators.js';
-import {BitcoinConnectElement} from './BitcoinConnectElement';
+import {BitcoinConnectElement} from './BitcoinConnectElement.js';
 import {withTwind} from './twind/withTwind';
 import {html} from 'lit';
-import './internal/bci-button';
-import './bc-connector-list';
+import './internal/bci-button.js';
+import './bc-connector-list.js';
 import {classes} from './css/classes';
 import {disconnectSection} from './templates/disconnectSection';
-import './bc-balance';
+import './bc-balance.js';
 import store from '../state/store';
-import './bc-currency-switcher';
+import './bc-currency-switcher.js';
 import {DEFAULT_BITCOIN_CONNECT_CONFIG} from '../types/BitcoinConnectConfig';
 
 // TODO: split up this component into disconnected and connected

@@ -1,6 +1,6 @@
 import {customElement} from 'lit/decorators.js';
 import {extensionIcon} from '../icons/connectors/extensionIcon';
-import {ConnectorElement} from './ConnectorElement';
+import {ConnectorElement} from './ConnectorElement.js';
 
 @customElement('bc-extension-connector')
 export class ExtensionConnector extends ConnectorElement {

@@ -1,20 +1,20 @@
 import {NostrWebLNProvider} from '@getalby/sdk';
-import {LNCWebLNProvider} from './connectors/LNCConnector';
-import {LnbitsWebLNProvider} from './connectors/LnbitsConnector';
-import './state/boot';
+import {LNCWebLNProvider} from './connectors/LNCConnector.js';
+import {LnbitsWebLNProvider} from './connectors/LnbitsConnector.js';
+import './state/boot.js';
 
-export * from './components/bc-button';
-export * from './components/bc-pay-button';
-export * from './components/bc-modal';
-export * from './components/bc-connector-list';
-export * from './components/bc-balance';
-export * from './components/bc-currency-switcher';
-export * from './components/pages/bc-send-payment';
-export * from './components/connectors/index';
-export * from './components/flows/bc-connect';
-export * from './components/flows/bc-payment';
-export * from './state/store';
-export * from './api';
+export * from './components/bc-button.js';
+export * from './components/bc-pay-button.js';
+export * from './components/bc-modal.js';
+export * from './components/bc-connector-list.js';
+export * from './components/bc-balance.js';
+export * from './components/bc-currency-switcher.js';
+export * from './components/pages/bc-send-payment.js';
+export * from './components/connectors/index.js';
+export * from './components/flows/bc-connect.js';
+export * from './components/flows/bc-payment.js';
+export * from './state/store.js';
+export * from './api.js';
 
 export const WebLNProviders = {
   NostrWebLNProvider: NostrWebLNProvider,
@@ -22,4 +22,4 @@ export const WebLNProviders = {
   LnbitsWebLNProvider,
 };
 
-export * from './types/PaymentMethods';
+export * from './types/PaymentMethods.js';

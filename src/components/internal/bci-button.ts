@@ -1,7 +1,7 @@
 import {html} from 'lit';
 import {withTwind} from '../twind/withTwind';
 import {customElement, property} from 'lit/decorators.js';
-import {InternalElement} from './InternalElement';
+import {InternalElement} from './InternalElement.js';
 import {classes} from '../css/classes';
 import {
   innerBorder,

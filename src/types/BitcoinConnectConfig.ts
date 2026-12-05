@@ -1,5 +1,5 @@
-import {ConnectorFilter} from './ConnectorFilter';
-import {WebLNProviderConfig} from './WebLNProviderConfig';
+import {ConnectorFilter} from './ConnectorFilter.js';
+import {WebLNProviderConfig} from './WebLNProviderConfig.js';
 export type BitcoinConnectConfig = {
   /**
    * Name of the application that the user is interacting with.

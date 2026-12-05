@@ -1,5 +1,5 @@
 import {WebLNProvider} from '@webbtc/webln-types';
-import {ConnectorConfig} from '../types/ConnectorConfig';
+import {ConnectorConfig} from '../types/ConnectorConfig.js';
 
 export abstract class Connector {
   protected _config: ConnectorConfig;

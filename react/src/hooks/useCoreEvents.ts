@@ -1,5 +1,5 @@
 import React from 'react';
-import {ComponentProps} from '../types/ComponentProps';
+import {ComponentProps} from '../types/ComponentProps.js';
 import {
   onConnected,
   onConnecting,

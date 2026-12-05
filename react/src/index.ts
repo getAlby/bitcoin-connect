@@ -1,7 +1,7 @@
-export * from './components/Button';
-export * from './components/PayButton';
-export * from './components/Connect';
-export * from './components/Payment';
+export * from './components/Button.js';
+export * from './components/PayButton.js';
+export * from './components/Connect.js';
+export * from './components/Payment.js';
 export {
   init,
   closeModal,

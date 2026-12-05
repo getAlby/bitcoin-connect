@@ -1,5 +1,5 @@
-import {Connector} from './Connector';
-import {ConnectorConfig} from '../types/ConnectorConfig';
+import {Connector} from './Connector.js';
+import {ConnectorConfig} from '../types/ConnectorConfig.js';
 import {
   GetBalanceResponse,
   GetInfoResponse,

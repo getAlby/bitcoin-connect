@@ -1,13 +1,13 @@
 import {createStore} from 'zustand/vanilla';
-import {ConnectorConfig} from '../types/ConnectorConfig';
+import {ConnectorConfig} from '../types/ConnectorConfig.js';
 import {connectors} from '../connectors';
-import {Connector} from '../connectors/Connector';
-import {Route} from '../components/routes';
+import {Connector} from '../connectors/Connector.js';
+import {Route} from '../components/routes.js';
 import {GetInfoResponse, WebLNMethod, WebLNProvider} from '@webbtc/webln-types';
 import {
   BitcoinConnectConfig,
   DEFAULT_BITCOIN_CONNECT_CONFIG,
-} from '../types/BitcoinConnectConfig';
+} from '../types/BitcoinConnectConfig.js';
 
 type ConnectOptions = {
   redirectTo?: Route;

@@ -1,11 +1,11 @@
 import {customElement, property} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {css, html} from 'lit';
-import '../internal/bci-button';
-import '../internal/bci-connecting';
-import '../bc-modal-header';
-import '../bc-router-outlet';
+import '../internal/bci-button.js';
+import '../internal/bci-connecting.js';
+import '../bc-modal-header.js';
+import '../bc-router-outlet.js';
 import {bcLogo} from '../icons/bcLogo';
 import {bcCircleIcon} from '../icons/bcCircleIcon';
 import {classes} from '../css/classes';

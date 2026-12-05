@@ -1,9 +1,9 @@
 import {customElement} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {html} from 'lit';
 import {classes} from '../css/classes';
-import '../internal/bci-button';
+import '../internal/bci-button.js';
 import {albyhubIcon} from '../icons/connectors/albyHubIcon';
 import {custodialWalletIcons} from '../icons/new-wallet/custodialWalletIcons';
 

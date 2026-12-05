@@ -1,7 +1,7 @@
-import {ExtensionConnector} from './ExtensionConnector';
-import {LnbitsConnector} from './LnbitsConnector';
-import {LNCConnector} from './LNCConnector';
-import {NWCConnector} from './NWCConnector';
+import {ExtensionConnector} from './ExtensionConnector.js';
+import {LnbitsConnector} from './LnbitsConnector.js';
+import {LNCConnector} from './LNCConnector.js';
+import {NWCConnector} from './NWCConnector.js';
 
 export const connectors = {
   'extension.generic': ExtensionConnector,
