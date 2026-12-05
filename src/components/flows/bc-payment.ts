@@ -1,14 +1,14 @@
 import {customElement, property, state} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {css, html} from 'lit';
-import '../internal/bci-button';
-import '../internal/bci-connecting';
-import '../bc-modal-header';
-import '../bc-router-outlet';
+import '../internal/bci-button.js';
+import '../internal/bci-connecting.js';
+import '../bc-modal-header.js';
+import '../bc-router-outlet.js';
 import {classes} from '../css/classes';
 import store from '../../state/store';
-import {PaymentMethods} from '../../types/PaymentMethods';
+import {PaymentMethods} from '../../types/PaymentMethods.js';
 
 @customElement('bc-payment')
 export class SendPaymentFlow extends withTwind()(BitcoinConnectElement) {

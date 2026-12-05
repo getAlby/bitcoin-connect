@@ -1,5 +1,5 @@
 import {customElement} from 'lit/decorators.js';
-import {ConnectorElement} from './ConnectorElement';
+import {ConnectorElement} from './ConnectorElement.js';
 import store from '../../state/store';
 import {flashWalletIcon} from '../icons/connectors/flashWalleticon';
 export const flashConnectorTitle = 'Flash Wallet';

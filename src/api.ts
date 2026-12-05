@@ -1,8 +1,8 @@
 import {SendPaymentResponse, WebLNProvider} from '@webbtc/webln-types';
 import store from './state/store';
-import {PaymentMethods} from './types/PaymentMethods';
-import {BitcoinConnectConfig} from './types/BitcoinConnectConfig';
-import {ConnectorConfig} from './types/ConnectorConfig';
+import {PaymentMethods} from './types/PaymentMethods.js';
+import {BitcoinConnectConfig} from './types/BitcoinConnectConfig.js';
+import {ConnectorConfig} from './types/ConnectorConfig.js';
 
 type LaunchPaymentModalArgs = {
   /**

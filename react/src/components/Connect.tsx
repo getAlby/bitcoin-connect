@@ -1,7 +1,7 @@
 import React from 'react';
 import '@getalby/bitcoin-connect';
-import {ComponentProps} from '../types/ComponentProps';
-import {useCoreEvents} from '../hooks/useCoreEvents';
+import {ComponentProps} from '../types/ComponentProps.js';
+import {useCoreEvents} from '../hooks/useCoreEvents.js';
 
 type ConnectProps = ComponentProps & {};
 

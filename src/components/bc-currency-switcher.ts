@@ -1,10 +1,10 @@
 import {customElement, state} from 'lit/decorators.js';
-import {BitcoinConnectElement} from './BitcoinConnectElement';
+import {BitcoinConnectElement} from './BitcoinConnectElement.js';
 import {withTwind} from './twind/withTwind';
 import {css, html} from 'lit';
-import './internal/bci-button';
-import './bc-connector-list';
-import './bc-balance';
+import './internal/bci-button.js';
+import './bc-connector-list.js';
+import './bc-balance.js';
 import {classes} from './css/classes';
 import store from '../state/store';
 import {getCurrencies} from '../utils/currencies';

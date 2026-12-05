@@ -6,7 +6,7 @@ import {withTwind} from './twind/withTwind.js';
 import {innerBorder} from './templates/innerBorder.js';
 import {classes} from './css/classes.js';
 import {launchModal} from '../api.js';
-import './bc-balance';
+import './bc-balance.js';
 import store from '../state/store.js';
 import {waitingIcon} from './icons/waitingIcon.js';
 

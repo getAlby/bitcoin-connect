@@ -1,6 +1,6 @@
 import {customElement} from 'lit/decorators.js';
 import {nwcIcon} from '../icons/connectors/nwcIcon';
-import {ConnectorElement} from './ConnectorElement';
+import {ConnectorElement} from './ConnectorElement.js';
 import store from '../../state/store';
 
 export const genericConnectorTitle = 'NWC';

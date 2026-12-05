@@ -1,6 +1,6 @@
 import {html} from 'lit';
 import {customElement, property} from 'lit/decorators.js';
-import {BitcoinConnectElement} from './BitcoinConnectElement';
+import {BitcoinConnectElement} from './BitcoinConnectElement.js';
 import {withTwind} from './twind/withTwind';
 import store from '../state/store';
 import {backIcon} from './icons/backIcon';

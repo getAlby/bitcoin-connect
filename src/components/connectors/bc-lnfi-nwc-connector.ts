@@ -1,6 +1,6 @@
 import {customElement} from 'lit/decorators.js';
 import {lnfiIcon} from '../icons/connectors/lnfiIcon';
-import {ConnectorElement} from './ConnectorElement';
+import {ConnectorElement} from './ConnectorElement.js';
 import store from '../../state/store';
 
 export const lnfiConnectorTitle = 'LN Link';

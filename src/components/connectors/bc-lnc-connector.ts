@@ -1,5 +1,5 @@
 import {customElement} from 'lit/decorators.js';
-import {ConnectorElement} from './ConnectorElement';
+import {ConnectorElement} from './ConnectorElement.js';
 import {lncIcon} from '../icons/connectors/lncIcon';
 import {getLNC} from '../../connectors/LNCConnector';
 

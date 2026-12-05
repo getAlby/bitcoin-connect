@@ -1,4 +1,4 @@
-import {ConnectorType} from './ConnectorType';
+import {ConnectorType} from './ConnectorType.js';
 
 export type ConnectorConfig = {
   connectorName: string;

@@ -1,8 +1,8 @@
 import {state} from 'lit/decorators.js';
 import store from '../state/store';
-import {InternalElement} from './internal/InternalElement';
-import {ConnectorFilter} from '../types/ConnectorFilter';
-import {Route} from './routes';
+import {InternalElement} from './internal/InternalElement.js';
+import {ConnectorFilter} from '../types/ConnectorFilter.js';
+import {Route} from './routes.js';
 
 export class BitcoinConnectElement extends InternalElement {
   // TODO: move state to individual components

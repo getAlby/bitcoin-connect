@@ -1,9 +1,9 @@
 import {html} from 'lit';
 import {customElement} from 'lit/decorators.js';
-import {BitcoinConnectElement} from './BitcoinConnectElement';
+import {BitcoinConnectElement} from './BitcoinConnectElement.js';
 import './bc-router-outlet.js';
 import {withTwind} from './twind/withTwind';
-import './bc-modal-header';
+import './bc-modal-header.js';
 import {closeModal} from '../api';
 
 @customElement('bc-modal')

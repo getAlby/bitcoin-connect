@@ -1,9 +1,9 @@
 import React from 'react';
 import '@getalby/bitcoin-connect';
-import {ComponentProps} from '../types/ComponentProps';
-import {useCoreEvents} from '../hooks/useCoreEvents';
+import {ComponentProps} from '../types/ComponentProps.js';
+import {useCoreEvents} from '../hooks/useCoreEvents.js';
 import {SendPaymentResponse} from '@webbtc/webln-types';
-import {useOnPaid} from '../hooks/useOnPaid';
+import {useOnPaid} from '../hooks/useOnPaid.js';
 import {PaymentMethods} from '@getalby/bitcoin-connect';
 
 type PaymentProps = ComponentProps & {

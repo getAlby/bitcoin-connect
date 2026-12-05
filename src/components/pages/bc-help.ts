@@ -1,11 +1,11 @@
 import {customElement} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {html} from 'lit';
 import {linkIcon} from '../icons/linkIcon';
 import {hr} from '../templates/hr';
 import {albyLogo} from '../icons/albyLogo';
-import '../internal/bci-button';
+import '../internal/bci-button.js';
 import {classes} from '../css/classes';
 
 @customElement('bc-help')

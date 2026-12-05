@@ -1,8 +1,8 @@
 import {customElement} from 'lit/decorators.js';
-import {BitcoinConnectElement} from '../BitcoinConnectElement';
+import {BitcoinConnectElement} from '../BitcoinConnectElement.js';
 import {withTwind} from '../twind/withTwind';
 import {html} from 'lit';
-import '../internal/bci-button';
+import '../internal/bci-button.js';
 import {classes} from '../css/classes';
 import store from '../../state/store';
 import {albyHubConnectorTitle} from '../connectors';
